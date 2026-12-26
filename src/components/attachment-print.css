@@ -1,0 +1,18 @@
+.attachment-print-page {
+  margin: 0 auto;
+  max-width: 70rem;
+  background: white;
+  color: #111;
+}
+
+.attachment-print-controls { padding: 1rem; }
+.attachment-print-page img { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+.attachment-print-page pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+
+@media print {
+  .attachment-print-controls { display: none; }
+  .attachment-print-page { max-width: none; }
+  .attachment-pdf-page { break-inside: avoid; break-after: page; }
+  .attachment-pdf-page:last-child { break-after: auto; }
+  .attachment-print-page img { max-width: 100%; max-height: 93vh; object-fit: contain; }
+}
